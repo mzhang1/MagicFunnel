@@ -56,7 +56,8 @@
   },
   "overrides": {
     "uuid": "^14.0.2",
-    "glob": "^13.0.6",
+    "glob": "^14.0.3",
+    "minimatch": "^11.0.4",
     "braces": "npm:@dieub/braces-depth-guard@3.0.3-pn.1"
   },
   "allowScripts": {
