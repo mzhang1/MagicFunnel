@@ -1,6 +1,6 @@
 import { Color } from '@/enums';
 
-const colorMap = new Map();
+const colorMap: Map<Color[], string> = new Map();
 colorMap.set([Color.White, Color.Blue], 'Azorius');
 colorMap.set([Color.White, Color.Black], 'Orzhov');
 colorMap.set([Color.Blue, Color.Black], 'Dimir');
