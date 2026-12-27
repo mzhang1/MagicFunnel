@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 export function useMultipleColors() {
-  const [colors] = useState([]);
+    const [colors] = useState([]);
 
-  return colors;
+    return colors;
 }
