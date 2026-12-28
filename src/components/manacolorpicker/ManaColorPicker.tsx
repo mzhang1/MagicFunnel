@@ -18,11 +18,11 @@ manaColorMap.set(Color.Green, GreenManaSymbol);
 
 export default function ManaColorPicker(){
     let colorToggle: Map<Color, boolean> = new Map([
-        [Color.White, true],
-        [Color.Blue, true],
-        [Color.Black, true],
-        [Color.Red, true],
-        [Color.Green, true]
+        [Color.White, false],
+        [Color.Blue, false],
+        [Color.Black, false],
+        [Color.Red, false],
+        [Color.Green, false]
     ]);
     const [colorState, setUniqueColorState] = useManaColors(new HashMap(colorToggle));
     const handleColorChange: Function = (event: MouseEvent, color: Color) => {
