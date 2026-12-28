@@ -10,7 +10,7 @@ export default function useManaColors(colorToggle: HashMap<Color, boolean>) :
 {
     const [colorState, setColorState] = useState(colorToggle);
     const setUniqueColorState: Function = (color: Color, newStatus: boolean) => {
-        let newColorState: HashMap<Color, boolean> = colorState;
+        let newColorState: HashMap<Color, boolean> = new HashMap(colorState.getDataSet());
         newColorState.set(color, newStatus);
         setColorState(newColorState);
     }
