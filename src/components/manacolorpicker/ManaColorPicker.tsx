@@ -1,4 +1,4 @@
-import { type ReactElement } from 'react';
+import { type ReactElement, useEffect } from 'react';
 import useManaColors from '@/hooks/useManaColors';
 import { Color } from "@/enums";
 import { HashMap } from '@/utils/hashmap';
@@ -31,7 +31,8 @@ export default function ManaColorPicker(){
 
     const ColorSymbols: ReactElement[] = [];
     manaColorMap.forEach((urlLink, color) => {
-        ColorSymbols.push(<img src={urlLink} onClick={(event) => handleColorChange(event, color)} />)
+        const classes = colorState.get(color) ? 'h-10 w-10 cursor-pointer' : 'h-10 w-10 cursor-pointer opacity-30';
+        ColorSymbols.push(<img src={urlLink} className={classes} onClick={(event) => handleColorChange(event, color)} />)
     });
 
     return <div className="h-10 flex flex-row gap-0.5">
