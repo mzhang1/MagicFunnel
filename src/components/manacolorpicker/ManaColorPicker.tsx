@@ -2,6 +2,7 @@ import { type ReactElement } from 'react';
 import useManaColors from '@/hooks/useManaColors';
 import { Color } from "@/enums";
 import { HashMap } from '@/utils/hashmap';
+import '@/css/components/manacolorpicker.css';
 
 import WhiteManaSymbol from '@images/mana/w.svg';
 import BlueManaSymbol from '@images/mana/u.svg';
