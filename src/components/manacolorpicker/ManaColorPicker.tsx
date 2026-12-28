@@ -26,7 +26,7 @@ export default function ManaColorPicker(){
     ]);
     const [colorState, setUniqueColorState] = useManaColors(new HashMap(colorToggle));
     const handleColorChange: Function = (event: MouseEvent, color: Color) => {
-        
+        setUniqueColorState(color, !colorState.get(color));
     }
 
     const ColorSymbols: ReactElement[] = [];
