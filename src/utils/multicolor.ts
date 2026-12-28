@@ -37,6 +37,11 @@ colorMap.set([
     Color.Green
 ], 'Five-Color');
 
+const colorSort = (a: Color, b: Color): number => {
+    return a - b;
+}
+
 export {
-    colorMap
+    colorMap,
+    colorSort
 }
