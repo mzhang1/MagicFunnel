@@ -22,6 +22,10 @@ export class HashMap<K extends number | string | symbol, V>
         return this.dataSet.size;
     }
 
+    getDataSet() : Map<K, V> {
+        return this.dataSet;
+    }
+
     map<R>(inputFunc: CallbackFunc<K, V, R>) : Map<K, R> {
         let result: Map<K, R> = new Map();
         this.dataSet.forEach((value: V, key: K) => {
