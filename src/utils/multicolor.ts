@@ -37,6 +37,14 @@ colorMap.set([
     Color.Green
 ], 'Five-Color');
 
+/**
+ * Sorts the colors in ascending order based on their enum value
+ * This is intended to be used with the Array.sort() method
+ * 
+ * @param a Color enum value
+ * @param b Color enum value
+ * @returns A negative number if a < b, zero if a === b, positive number if a > b
+ */
 const colorSort = (a: Color, b: Color): number => {
     return a - b;
 }
