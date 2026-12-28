@@ -1,6 +1,7 @@
 import { type ReactElement } from 'react';
 import useManaColors from '@/hooks/useManaColors';
 import { Color } from "@/enums";
+import { HashMap } from '@/utils/hashmap';
 
 import WhiteManaSymbol from '@images/mana/w.svg';
 import BlueManaSymbol from '@images/mana/u.svg';
@@ -16,6 +17,14 @@ manaColorMap.set(Color.Red, RedManaSymbol);
 manaColorMap.set(Color.Green, GreenManaSymbol);
 
 export default function ManaColorPicker(){
+    let colorToggle: Map<Color, boolean> = new Map([
+        [Color.White, true],
+        [Color.Blue, true],
+        [Color.Black, true],
+        [Color.Red, true],
+        [Color.Green, true]
+    ]);
+    const [colorState, setUniqueColorState] = useManaColors(new HashMap(colorToggle));
     const handleColorChange: Function = (event: MouseEvent, color: Color) => {
         
     }
